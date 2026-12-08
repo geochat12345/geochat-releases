@@ -1,0 +1,6 @@
+{
+  "versionCode": 2,
+  "versionName": "1.0.2",
+  "apkUrl": "https://github.com/geochat12345/geochat-releases/releases/latest/download/geochat-soberano.apk",
+  "notas": "Sincronización de arranque en setup y mejoras de seguridad local."
+}
